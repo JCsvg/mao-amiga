@@ -1,6 +1,20 @@
 # Mão Amiga
 
-Aplicativo Flutter para aproximar voluntários e organizações. A versão de IHC inclui um feed de publicações, descoberta de organizações, eventos, notificações e perfis de usuário e ONG.
+O projeto começou em Engenharia de Software e ganhou uma interface em Flutter na disciplina de Interação Humano-Computador da UEL. Com dois perfis de demonstração, é possível acompanhar publicações, descobrir ONGs e consultar eventos.
+
+<p align="center">
+  <img src="imagens/readme/mao-login.webp" width="35%" alt="Entrada no Mão Amiga">
+  <img src="imagens/readme/mao-feed.webp" width="35%" alt="Publicações das organizações">
+</p>
+
+## Ferramentas usadas
+
+| Ferramenta | Uso no projeto |
+| --- | --- |
+| Flutter e Dart | Telas de descoberta de ONGs, eventos e perfis. |
+| Signals | Estado compartilhado entre as telas. |
+| JSON | Credenciais locais dos dois perfis de demonstração. |
+| Java 21, Spring Boot e PostgreSQL | Backend da etapa de Engenharia de Software, independente da demonstração em Flutter. |
 
 ## Executar a interface
 
